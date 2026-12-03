@@ -1,0 +1,11 @@
+{
+  "name": "hello-world-site",
+  "version": "1.0.0",
+  "description": "我的第一个 AI 开发的 Hello World 网站（纯 Node.js 原生 http 模块，无需安装任何依赖）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "songfang",
+  "license": "MIT"
+}
